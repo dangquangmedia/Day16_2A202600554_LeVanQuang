@@ -1,8 +1,8 @@
-# Day16-A20-XXXXX-LeVanQuang
+# Day16-A20-2A202600554-LeVanQuang
 
 ## Thông tin học viên
 
-- Mã học viên: A20-XXXXX
+- Mã học viên: 2A202600554
 - Họ tên: Lê Văn Quang
 - Track: AI Product Strategy
 
